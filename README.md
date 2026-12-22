@@ -1,1 +1,0 @@
-# taka77-work.github.io
